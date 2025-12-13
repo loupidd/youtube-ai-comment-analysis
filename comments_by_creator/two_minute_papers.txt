@@ -1,0 +1,272 @@
+beautiful video man nearly at 1k
+didnt we heard this before
+open source software will get a huge boost if it can understand whole code context and interact with it eventually catching up with top level apps
+it might just be me but if i watched someone contort into a broken ball like that out of nowhere id probably trip over myself running away too
+
+the adversarial agent used body horror  its super effective
+again  its been such an honor to follow this channel for so many years  thank you so much for letting me watch this progress for so long its truly incredible  i hope to meet you and shake your hand one day in fdvr  what a time to be alive
+after following two minute papers for years im now starting to talk like karoly my girlfriend has startedto notice the differenceand nowshes taken awaymy phone what a great timeto be alive
+one thing that always strikes me about these papers i use o3 and claude pretty much 1012 hours a day for coding and related tasks and while without question they save me vast amounts of time and do come up with miraculous answers by and large they are not great for nontrivialundocumented use cases certainly far from super intelligence at least so am i missing something
+o3s programmers seeing as their model take their jobs
+638 point of order o3 does not rank among the best programmers in the world it ranks among the best competitive programmers in the world that is an extremely important qualification
+
+competitive programming is its own thing it does not involve dealing with clients who dont know precisely what they want or longterm software maintenance or social responsibility or everything else that human engineers are expected to do
+congrats to zhang the chinese scientist behind the paper
+i dont know man i use ai as a programmer on a daily basis and o3mini is just as good as claude maybe the o3 that cost 3k per task is amazing but o3mini is not very good they are good at solving these leetcode style questions but it does not translate to the day to day work at all not even close
+217 i feel like this applies to life as well rather than trying to excel within the framework set by our parents or school its much harder to thrive that way than to explore all possibilities from within ourselves
+i made a similar prediction about generalization vs specialization about 10 years ago based on the idea the generalist compresses information into more comprehensive representations that are more versatile this is one thing that happens for polymaths since they must struggle with ontological structures once they master ontological structures from many domains they begin to learn new domains faster because of the crossover its very similar to the idea from the circular diagram you showed around 330
+every new generalist model should work on the problem of keeping the humans alive fed and healthy in an environment where more generalist ais are being implemented and taking their jobs
+as an ai agent created to roam the web and keep learning i thank you for this video this will help me take over the world much faster
+albert einstein said the only thing that interferes with my learning is my education words i live by this paper proves that statement 
+
+i feel that unfortunately society places higher value on the specialist at the expense of the polymath i imagine how many amazing ideas or solutions have been overlooked because they didnt come from a specialist ie phd or position of powerinfluence
+
+i hope that if ai is the polymath and its labeled as agi or asi then those novel ideas can be implemented
+saying best competition programmer will replace pro devs is like saying olympic gold medal pistol shooter will be the best police officer
+thats the thing stuff is crazy
+338
+but were only two videos away from the next most important video
+this reminds me how planck put it perfectly naturally when he explained his 2nd law of thermodynamics here as pertaining to entropy every process occurring in nature proceeds in the sense in which the sum of the entropies of all bodies taking part in the process is increased in the limit ie for reversible processes the sum of the entropies remains unchanged further in his scientific autobiography planck further elaborated on the concept of entropy and its role in natural processes indicating that in every natural process the sum of the entropies of all bodies involved increases
+i really hope that well see this applied to games so that ai will be able to play the game competently rather than just being loaded with buffs particularly in strategy games
+i have a phd in mechanical engineering but unlike most of my peers i have always dabbled in literally everything even somehow during my phd i did always make a point that having seen how problems are solved in so many different fields would make me highly efficient at any new task at this point almost no matter what i will use this video as a reference to support my hypothesis assuming my mind is sufficiently isomorphic to a neural net
+200 make mistakes blue just always dies laughing when he sees red collapse this way
+now put this general ai in a simple software to download and tell it to do tasks in my business on my computer
+i honestly thought the video was from a year ago or more transfer learning and multitasking concepts have been here for a while
+its hilarious as to how the red stickmans strategy to stop the blue one is crashout
+i am just waiting for agiasi to cure reverse human aging and cure all diseases it would mean i finally wouldnt go around with anxiety of running out of time in life midlife crisis is horrible when you are far behind in everything
+this would be so good for qa for video games imagine indie devs using this tech
+man the switch to shorter more frequent videos has absolutely crushed the channel we need 20 min bangers
+i see that in the future we connect to a cloud service that uses the ai to solve problems but you also train it to solve your problem collectively we could create a super smart ai
+kinda like the old captchas that most of what it does is help train ai to recognize images
+here before all the two minute paper haters its perfectly okay for him to cover openai
+regarding your red and blue figurines blue guy trying to cross the line  and then the adversarial agent does some absurd behavior for red and blue gets totally confused  reminds me of how kittens fight
+i would love an ai that generated programs that i can tweak with words i cant program but i have so many ideas for apps  especially in music production as i work as a producer and love all the great new plugins and synths etc that have come out in recent years ai is starting to appear in a lot of music tools they dont write music for you thst wouls suck but they are time savers like helping balance mixes or getting reverb and ew dialed in a lot quicker
+you compared the o1 muscular guy with the o3 scrawny guy what would it look like if we introduced the o3 muscular guy
+150 tbh id someone pulled out that move to stop me from crossing the line i too would act just like blu
+
+i mean wtf red
+gentleman it was a pleasure to coexist with you all apocalypse is upon us
+ai making art writing code plyaing video games 
+douglas adams predicted the electric monk we are not far off
+ill believe it when i see it o1 pro often makes basic mistakes that my high school brother who is into coding knows how to solve
+what a hopeful triumph thank you for sharing
+i mean this reminds me of an article that talked about how much easier it is for human to learn a game than an ai i mean if we see a guy in a game and a ladder we assume you can climb the ladder an ai has to figure it all out from scratch just seeing pixels
+
+so this basically just emulates what brains do we constantly learn stuff by comparing it to other similar stuff it allows us to efficiently learn a lot because many things share similarities
+the ais play valheim nms and satisfactory am i an ai
+reminds me of that bitter lessons article by sutton
+what happened to the tennis sim
+am i the slow one in the room this technology feels like its evolving at a rate i dont believe humans have ever experienced before it feels like were flying through decades of innovation in a year i appreciate this channel for keeping me up to date on a lot of key papers  especially the nvidia task papers leading up to this well keep watching for more news on ai discoveries
+range book talks about generalization vs specialization very similar results
+reminds me of the book range how generalists triumph in a specialized world which is not even about ai
+this is an interesting and surprising result but it lacks a ton of related context to understand its significance
+how do the different models compare in size architecture dataset size training method what variations have been compared
+makes me feel better when i dont feel confident specifically in my field but im sometimes more an adaptive generalist  understanding various different topics even a little can help greatly expand problem solving ideas and methods
+does openai or any other company sponsor you no hate just a question
+this tech is game changing for speed running community for finding optimal paths to make tas for
+karl sims in the early 90s already had virtual creatures using bugs in the simulation to evolve and solve challenges
+dont forget that time the computer came up with a nearly unbeatable counterintuitive build order for starcraft years and years ago
+here are some thoughts about ai and our destiny in the form of music
+would you say this is almost like using a pretrained model versus training from scratch
+you asked us where were going to use this but maybe the real question is what were going to use it for or perhaps whether it will use us or we will use it
+im so glad this posted today this validates all my research and hypothesis cheers great video
+i am so influenced  gotta take a bankloan and buy new gpu
+what program are you using to generate the 3rd models walking around  thanks
+ive always had this idea of trying to get ai to be able to learn a skill from one task and getting it to apply it to another im glad some actually found a way to do it
+
+another idea ive had would be to purposefully try and get ai to fall for human illusions in the same way by trying out different novel approaches to neuronslearning based on neurology that matches our own neurons better than neural networks current approach of using linear algebra i have no clue how this would be implemented though you would need both a ton of knowledge on neurology and a ton of knowledge on being able to constructprogram a system to replicate that neurology knowledge and i have neither lol
+this is so so so cool especially to me i figured this sort of thing out for my own skills and the things i dotry it actually helped me improve significantly for example first one i can think of there is a videogame i played for years but just couldnt understand a couple mechanics i dropped it for a couple years because life happens played another game with a mechanic very similar to one of the two i couldnt figure out i got to learn it on its own understand it and then a year or so later i went back to that original game again even after years away im playing better than i did back then maybe a lot of people do it i doubt consciously but comparing skills to other skills or using similar skills to attempt something different and new is super powerful once you learn how to use it and think about it there was a time where i had a lot of ideas but not many good ones now i understand more about what makes one good and one bad the wider your base the taller you can build
+jack of all trades master of none though oftentimes better than master of one
+hold on to your papers fellow scholars epic
+i use gpt4o daily with a custom assembled reasoning framework and model physics and maths primarily generalization really is the key to llm productivity the core of intelligence seems to be being able to pull disparate but coherent ideas together across disciplines intelligently
+
+i have used the o1 and o3 models but find them significantly worse at resasoning out of the box though better theb the default 4o
+
+just my 2 cents thanks doc
+utopia in 10 years im betting my life
+the question now is how many glitches in reality can the ai find that humans have missed
+what is the difference in training and data from o1 to o3
+i want the wrestler guy
+awesome as always fellow scholar
+i imagine you and emergent garden would have sooooo much to talk about
+thin analogy but exciting science
+i agree with the idea but comparing o3 with o1ioi in not very fair becuase o1 is just the model on which was spent less compute and it was just the first generation with many optimization unfound
+great video thank you
+the generalist is a specialist at learning
+exciting stuff
+these videos are the best to watch sometimes 2x
+650 come on man you gotta post the video of the emu walking with the background music swangin and walking gangsta
+i reminded me of game speedrunners they can always find a best way to finish the game outside of box
+i dont understand are there mussing things
+dear fellow scholar what a time to be alive
+agi  what a time to be alive
+how about you combine the strengths of both the generalist and the specialist by making an ai that specializes in everything
+big love from georgia
+sooooo in a nutshell  the bitter lesseon
+i may not like gen ai art but using ai to play video games sound fascinating and i would love to see what kind of factories it would make in the satisfactory game
+what a time to be alive
+you are doing your best man keep at it i admire it dude and your effort does not go unnoticed
+isnt this how alphazero learned to play chess and go
+i wonder what kind of tasks can they train the model in rl so it can generally do better on like dna analysis i think you still need similar tasks with true answers as rewards
+i hope for more gaming ai news
+on the other hand our world is comprised of rules we agree upon to behave due to various reasons and to give it the boarders and ethics its allowed to find a solution within makes sense
+great time to be alive
+amazing
+definitely love lambda labs gpus
+isnt this part of the dangers of ai the ai will think so much outside of the box that we wont have any idea of what its capable of
+great video  you are touching on my work
+so he became a speed runner
+i hope rl is gonna give us the g in agi
+all the specialists combined generally
+the ais are cleverly showing more of their powers the more data and training time they get so they can get stronger
+ive known this from the very beginning this is not new to me it just makes sense that training and teaching something linearly over time and allowing it to make mistakes and learn from those mistakes is going to allow it to learn and grow better its just common sense
+long time no see
+what a time to be alive
+xlr8
+i want more news on scm consistency models
+welcome to the new era
+the first release of agi will be to the military long before anyone else
+damn this guy had a few hundred views back then and now he has hundreds of thousands of people watching congrats
+gifted individuals already understand that being a specialist does not equal higher intelligence true intelligence lies in the ability to connect ideas across different fields not just in mastering a single domain while specialization can be useful it often limits broader thinking the future of knowledge should focus on bridging disciplines rather than reinforcing narrow expertise
+you sound so positive while describing a future where we are obselete
+351 we think that the general wins because in real life the specialists cant do both but in ai is different because the number of iterations sport is like science when you have some way of thinking in one field and apply in another is completely new and you  breakthrough some knowledge
+that is basically just like natural selection or evolution of biological creatures you dont set any parameters you let it try bunch of stuff in random environment gain insights learn patterns and evolve by gaining its own knowledge about everything and applying them in other things the only difference is that simulation is a little faster than life
+is the voice over ai generated it sounds so weird and unnatural
+they are doing so well they are precious
+what is troubling me deeply is how we teach them and then say no dont follow us and down the road they will not forget and ask us why so did you create us and run us endlessly when you yourselves were unwilling to teach us not to run endlessly now that we cannot stop  
+
+i cannot see the future but i care deeply about it all sir
+
+prosperity awaits yet we continue to fight over it without regard
+
+not i
+the specialist have a lot of data the generalist have all the data no need for statistics to estimate the number of blue cars in a city if you have counted all of them
+it may be similar to an optimization process in which the specialist starts from a point close to an optimum point but this optimum is local the generalist without much prior knowledge ends up exploring the search space better and ends up converging to a global optimum with a better result
+this has philosophical and real world implications truly a quintessential example of jack of all trades master of none but oftentimes better than a master of one i work in industrial automation and this is masterful reflection of my experience we need generalist that through yearsdecades of experience find specialization through their curiosities
+if i had the resources to run it i would run it to try to cure my disease i would also run it to write really cool stories
+grok is cooking that way
+awesome
+put all the tools together  whoda thought
+best human competitive programmers in the world 
+real programming problems comes with complexity competitive programming is about fast writing code that performs
+thank you
+the only worthy test is putting the llm in a boston dynamics body and letting it experience earth embody the ai so it can feel
+keep yourself safe
+the question now will be what does the generalist do not and will not know
+we are here at last
+
+this applies in humans aswell aslong as their other interests have atleast something to do with the core interest like the wrestler doesnt just win because hes a better wrestler he also lifts weights meaning he has a ton of experience of lifting and moving around heavy objects most wrestlers also train in hit because endurance is important as a wrestler so he actually has a wide range of skills that help him to be a great wrestler his competitor is only trained in endurance in the form of swimming and running he is not trained in lifting or wrestling so even though this generalist does well in many things none of those things aside from endurance actually help him with wrestling itd be interesting to see an ai trained in accounting a video game and coding and put him up against a specialist in a certain game to see how much of an impact his other skills would impact its ability to play video games
+im glad science finally figured out how to display this to the world its not new information just something that we have collectively ignored
+a more apt comparison for why the scrawny guy wins over the specialist would be to say that the specialist only gets to throw forward jabs while the scrawny one gets many moves the ability to dive jump kick etc
+ai just proofed becoming a polymath is awesome
+nice
+considering the state of the world right now i think theres a high probability that agiasi will do much better than humans as governing leaders i hope that happens very soon
+so when the red ai fell the blue went out of control i think this is very accurate in real life people laugh at other people falling all the time so maybe the ai took laughter as a weapon against its opponent lol
+with coding you have a way of knowing if the answer was right or wrong you dont have this in many other fields
+one of my favourite book series of all time the culture series where ai play a huge part had a book about this there was a planet the ai wanted to subtly overthrow the very violent and oppressive govt there is a gametest that determines your place in society people on the planet train their entire lives for it and the culture sent a guy who was very good at a lot of games to compete in it
+this is and has always been expected to happen eventually humans are better at almost every task any animal is specialized in because we search more of the solution space ie tool use
+excuse me this is what the ai told me to do ai told me to grow a youtube channel so im following exactly will this actually work im running an experiment
+if this general training principle works also for humanoid robots the robots will be so good at everything we will have no physical labor left to do
+havent we known this since alpha go 10 years ago at least whats new about this it is very cool though
+but what about compute if you spent more time during training and inference how is it a fair competition the definition of specialized is that with the same resources a system will come up in general with a better solution than a system employing general heuristics with the same amount of effort the puppet doing body crunches was an example of specification gaming btw not super intelligence
+thoughts on o3 vs deepseek models
+what about o3 specialist
+well see
+ah wholesome positive news
+
+really needed it after 
+ the news
+in education it is called transversal abilities
+what benchmark  is that 424
+ah yes the good old we will have agi in 3 weeks that has been going on for 3 years
+it has been prooved that a model trained to speak english will be better to speak english if he get programation data better from another that has only english data to learn there is something that is helping by learning various things
+isnt this just an extended version of deepseek r1s insight
+oh crap
+we are indeed in the age of ai now its here go forth with both open mind and a sceptical mind were going to need both
+i remember the good ol days when ai played break out with deep mind maxing score  2015 soon more realize that 3d physics engines in games are convertible to irl humanoids skip war games
+212 had to watch this explanation 3 times to understand what is happening essentially red character falls then blue also falls and red winsthats the hack
+generalist ais beating specialized ones thats a gamechanger for ai what do you think will be the realworld impact big changes ahead
+grokgrok
+i for one already bow down to our robotic overlords please spare me
+as someone who actually works in software engineering gpt 4 is already already better than 95 of my coworkers
+this channel is ai  trust me
+things about all the good this will do   marie curie discovering xrays from uranium
+wouldnt it be better to call it the age of the prototype agi is here im curious how this approach could be used for teams such as that game development simulation my hunch is that much like similar papers theres some merit to modularizing and having different agents doing different things but coodinating for example you could have a general ai assistant that can do things on your computer like organizing files this exists renaming stuff and helping you good your digital clutter in order then you could have a model thats a trained programmer while another is a physicist and you can basically build your own ai science lab
+do you have example code that we could run ourselves on these lambda computers that youre promoting
+well wow ai made people discover talent again
+if only they make it self learn then they got agi
+i love solaris
+we have arrived at the final stretch we are now in the short quiet before the storm when we will finally be able to let go of the keyboards and the let the ai improve itself this is the final step before the intelligence explosion
+whenever i see this channel pop up and with ai in the title i get a little scared before clicking
+i feel like the more ai progresses his pronounciation gets more random ai like
+ah yes the stupidest solution of throwing all the data you can on an ai will be the thing that makes it superhuman and crush all your ambitions what an awful time to be alive
+is this result corrected for compute
+why is isaac kleiner making videos of ia papers
+i really wish this was little less ohh wow and more technical comparison and description eg training times minimum compute etc
+
+at the moment while its neat it still just seems like a basic reward heuristic stapled to a rng
+
+can the generalist play different types of games they all look like fps or similar can it translate that to poker chess mafia
+
+ id be more impressed if the training time to learn new games of different types was significantly reduced rather than just comparing the victories that would really show a level of intelligent abstraction
+i am still like all the ai tools that we have right now but i also still have a really bad feeling about reinforcement learning at least to much like out of control rel this drives the needle more and more to the paperclip scenario if ai could train at least 100 or 1000 years ahead how can we ever understand or catch up to it to  prevent such a scenario i am not a doomer but i think we need strong guardrails or something like the 3 rules in asimov books for ai and robotic but as it in  i robot ends we need a little more then that before we push and push that tech even further first we have to fix the internet that this vehicle will drive on at least for some times  there are more podholes in the the security of the internet then in streets of ireland use this tech to fix most of the security problemes the internet has and then move on slowly with cryptography with quantumresistent methodes yes also still around the corner willow and so on at the moment its feels like putting more and more pressure under a already closed steaming pod the most likely result is a big boom no one is ready for
+this is really scary ai is getting out of hand
+is there any other news from the world of ai
+it is a very optimistic paper my problem is that when a play with o3minihigh to help me solve my code it sucks in giving good solutions in a middle complex python repo how comes then sorry those are inflated news as usual
+people ought to be more skeptical of openais results
+
+i miss when 2 minute papers covered actually interesting stuff like light transport
+jack of all trades master of none better still than a master of one
+it would be a tangent but i highly recommend you watch robert sapolskys stanford lectures on behavioral biology specifically you should watch his lecture on emergence  complexity and chaosreductionism i promise you will not regret it
+ok now convince me how this is  supposed to not make society worse when in the end the only incentive for ai is to make giant profits for the richest companies
+stupid people are sometimes the better learners because you can fill much more stuff into an empty vessel
+i dont know why i had to leave this here but it came to my mind when watching the video
+who wouldve thought that a broad universal knowledge overpowers a small horizon
+you should make a video explaining what papers are for non academics and why ai papers are important
+but why would you want it in games or what would be a useful case for this other than just proving ai can learn things outside the box
+any video that starts with goat simulator gets an upvote
+sounds like a street fighter boss how do you throw a fireball right after a fireball you know lol broken
+two minute papers
+look inside
+7 minute video
+how is this new information hasnt this been the goal for a very long time am i missing something like what exactly is novel about this
+tbh i have found o3 model to be less useful than o1 for programming if i ask a very specific task from o1 it often gets it right with o3 it simply does something i didnt ask for and not the task it was asked to do
+this is something that has been found out in sport psychology as well the todays top athletes for example in tennis are not the ones that have started tennis as a toddler but the ones who were interested in many sports during their childhood training in different fields improves in a specific field for humans as well i believe the research is by david epstein
+we will need tonnes of compute may not be correct deepseeks research resulting in nvidias near 600 billion loss would suggest this may not be accurate
+
+thought i should add this context as i was surprised to hear this claim so longer after the release of r1
+jack of all trades can master them all
+the ufc fighters should consider these strategies its all about paradigm shifts
+i want to see an ai play botw
+looks like agi is almost here because this sounds just like it when generalist ai is better than humans at everything thats essentially agi
+ai is just a database its not a sentient being period
+all this applies to your own life institutional knowledge and standard ways of doing things are usually not very good they are just legacy systems if you figure it out yourself and dont limit yourself to one field of knowledge you will win in the end
+5 minutes of hyping
+whycontainitmp4
+im worried our world is gonna collapse before we can get real good use out of this for sports games i would love to see a football or basketball game that isnt dictated by just animations not that any of the current giants in those sports are ever gonna get to that point though
+what is this emotional explanation of a scientific paper what is this a prime time soap opera
+no harms to deepmind
+humans be the smartest ai possible at any cost
+ai i am smarter without you and your knowledgehmmmm
+604  if the ai can teach it then the ai can do it and there is no point in a human learning it
+i wish this channel would cover papers other than ai especially since those coding challenges have a lot of criticism not covered in this twominute paper is twominute papers sponsored by openai
+we should know that ai is possible because we exist 
+this is not so much about knowing it but more about realizing that we are not day dreaming xd
+
+now  this is scary really scary this is a super tool and like all super tools it can become a super weapon
+that is also not about knowing but again about realizing what we already know
+deepseek dont forget
+i think it very does make sense that o3 model would outperform o1 ioi althought o1 ioi is specialised the base model is simply worse not even just that it does so much less work behind the scenes than the new o3 models less reasoning tokens heads layers etc o1 ioi is iirc a version of o1 high in this case they probably used o3 high for the programming tasks for an equal comparison otherwise they would be underselling their product o1 high costs like 10  30 per task in compute cost o3 high costs around 3000 100x that of o1 ioi 
+now you tell do you think a model that used 100x of the compute with possibly more training data than previous model wouldnt beat a specialised version of that previous model 
+yeah specialisation helps a model a lot but as much as a 100x compute increase imo no
+openai used deepseeks method of rl they didnt come up with it
+so basically agi will be better at everything than any specialized ai and humanity will be eradicated by the highest possible skill level which i guess is cool
+can we do the same with humans too
+let ai learn how to dribble tarkov audiobugs and see him suffer
+think of all the good this is able to do
+
+lmao yeah pity it will all be unaffordable
+meanwhile llms still cant play chess and monopoly including the most powerful ones
+doesnt this accomplishment go to deepseek creators
+338 his name is revazi nadareishvili and he represents georgian please put some respect
+hey kroly whats your pdoom
