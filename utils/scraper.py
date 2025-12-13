@@ -1,24 +1,51 @@
-from base64 import BeautifulSoup
+from selenium.webdriver.common.by import By
+import time
 
 class YouTubeScraper:
-    def extract_comments(self, html):
-        soup = BeautifulSoup(html, 'html.parser')
-        comment_threads = soup.find_all('ytd-comment-thread-renderer')
-        comments = []
+    def __init__(self, driver):
+        self.driver = driver
 
-        for thread in comment_threads:
-            try:
-                comment = thread.find('ytd-comment-renderer', id='content-text').text.strip()
-            except:
-                comment = None
+    def extract_comments(self, limit=300):
+        comments_data = []
 
+        # give YouTube time to fully render comments
+        time.sleep(3)
+
+        comment_elements = self.driver.find_elements(
+            By.CSS_SELECTOR,
+            "ytd-comment-thread-renderer"
+        )
+
+        for comment in comment_elements[:limit]:
             try:
-                author = thread.find('a', id='author-text').text.strip()
+                author = comment.find_element(
+                    By.CSS_SELECTOR,
+                    "#author-text span"
+                ).text.strip()
             except:
                 author = None
-            
-            comments.append({
-                "author": author,
-                "comment": comment
-            })  
-        return comments
+
+            try:
+                text = comment.find_element(
+                    By.CSS_SELECTOR,
+                    "#content-text"
+                ).text.strip()
+            except:
+                text = None
+
+            try:
+                likes = comment.find_element(
+                    By.CSS_SELECTOR,
+                    "#vote-count-middle"
+                ).text.strip()
+            except:
+                likes = "0"
+
+            if text:
+                comments_data.append({
+                    "author": author,
+                    "comment": text,
+                    "likes": likes
+                })
+
+        return comments_data
