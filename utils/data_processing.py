@@ -18,8 +18,14 @@ class CommentProcessor:
         return text.strip()
 
     def analyze_sentiment(self, df):
-        df["polarity"] = df["comment_clean"].apply(lambda x: TextBlob(x).sentiment.polarity)
-        df["sentiment"] = df["polarity"].apply(self._label_sentiment)
+        # numeric score → DB column sentiment (REAL)
+        df["sentiment"] = df["comment_clean"].apply(
+            lambda x: TextBlob(x).sentiment.polarity
+        )
+
+        # label → DB column polarity (TEXT)
+        df["polarity"] = df["sentiment"].apply(self._label_sentiment)
+
         return df
 
     def _label_sentiment(self, score):
